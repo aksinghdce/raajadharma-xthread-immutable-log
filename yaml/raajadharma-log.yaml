@@ -626,3 +626,17 @@ updates:
   reason: Same pattern
   source_hash: seedhash-1
   entry_number: 34
+- entry_number: 35
+  date: '2026-11-27T05:43:15.263057'
+  actor_wallet: portal
+  action_type: portal_contact_lead
+  description: Portal submission via raajadharma.org — General
+  lead_id: QOS32337QX
+  interest: General
+  email_hash: sha256:dp_27fdfa14de13730a24ae45d41e35232a
+  referrer: direct
+  media_hashes: []
+  ipfs_hashes: []
+  x_tweet_id: ''
+  community_url: https://x.com/i/communities/1981771124343283876
+  verified_by: []
