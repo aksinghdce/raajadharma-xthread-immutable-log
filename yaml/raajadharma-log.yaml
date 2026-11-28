@@ -655,3 +655,18 @@ updates:
   x_tweet_id: ''
   community_url: https://x.com/i/communities/1981771124343283876
   verified_by: []
+- entry_number: 37
+  date: '2026-11-28T07:28:12.889050'
+  actor_wallet: portal
+  action_type: portal_contact_lead
+  description: 'Portal submission via raajadharma.org — Navakula immersion: Spring
+    Dīkṣā Immersion'
+  lead_id: LQEAQXLT8W
+  interest: 'Navakula immersion: Spring Dīkṣā Immersion'
+  email_hash: sha256:dp_29f673cba891d2e1a9898fe2bbfc360c
+  referrer: direct
+  media_hashes: []
+  ipfs_hashes: []
+  x_tweet_id: ''
+  community_url: https://x.com/i/communities/1981771124343283876
+  verified_by: []
