@@ -670,3 +670,14 @@ updates:
   x_tweet_id: ''
   community_url: https://x.com/i/communities/1981771124343283876
   verified_by: []
+- action_type: conversation_seed_review_requested
+  seed_id: seed-1
+  segment_id: 2
+  requested_by: M007
+  requested_at: '2026-11-30T18:29:55.442664+00:00'
+  reason: Needs review
+  comment: Needs review
+  source_hash: seedhash
+  sha256_fingerprint: d4887d3eb86d701050cc9f51e5a25e778a3eaa3b6ded3d9447baa3688d2dc1a8
+  review_id: review-20261130T182955-03a8cd
+  entry_number: 38
