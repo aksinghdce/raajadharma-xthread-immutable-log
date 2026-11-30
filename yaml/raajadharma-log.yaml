@@ -690,3 +690,10 @@ updates:
   source_hash: 9af4b3dac3cf69715ef236e10fcf69b19e0a5dec0975c6660383b3d6bf3bc6c7
   sha256_fingerprint: 2eb07352dcc09a24a15d060040140d713131d7fa0da26ad059cf2db3309138ff
   entry_number: 39
+- action_type: conversation_seed_archived
+  seed_id: seed-1
+  archived_by: M007
+  archived_at: '2026-11-30T18:29:59.024302+00:00'
+  reason: No longer needed
+  source_hash: seedhash
+  entry_number: 40
