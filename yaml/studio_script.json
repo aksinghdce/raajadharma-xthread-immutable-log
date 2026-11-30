@@ -1,14 +1,14 @@
 {
-  "version": 25,
+  "version": 26,
   "finalized": false,
-  "uploaded_by": "M001",
+  "uploaded_by": "M002",
   "uploaded_at": "2026-11-30T18:29:50.966626+00:00",
-  "updated_at": "2026-11-30T18:29:50.966626+00:00",
+  "updated_at": "2026-11-30T18:29:53.287813+00:00",
   "current_script_id": "script-20261130T182950-088d5d",
   "source_filename": "studio_script.json",
-  "source_yaml": "title: Test Script\ndescription: Draft\nlines:\n- slot: 1\n  speaker_hint: ''\n  content: संस्कृत ॰ नमो नमः\n  notes: null\n  line_type: sanskrit\n  note_subtype: null\n  segment_id: null\n  layers: null\n  grammar_notes: null\n",
+  "source_yaml": "title: Test Script\nlines:\n  - slot: 1\n    text: \"संस्कृत ॰ नमो नमः\"\n",
   "title": "Test Script",
-  "description": "Draft",
+  "description": "",
   "lines": [
     {
       "slot": 1,
@@ -622,17 +622,17 @@
     },
     {
       "id": "script-20261130T182950-088d5d",
-      "version": 25,
+      "version": 26,
       "finalized": false,
       "finalized_by": null,
       "finalized_at": null,
-      "uploaded_by": "M001",
+      "uploaded_by": "M002",
       "uploaded_at": "2026-11-30T18:29:50.966626+00:00",
-      "updated_at": "2026-11-30T18:29:50.966626+00:00",
+      "updated_at": "2026-11-30T18:29:53.287813+00:00",
       "source_filename": "studio_script.json",
-      "source_yaml": "title: Test Script\ndescription: Draft\nlines:\n- slot: 1\n  speaker_hint: ''\n  content: संस्कृत ॰ नमो नमः\n  notes: null\n  line_type: sanskrit\n  note_subtype: null\n  segment_id: null\n  layers: null\n  grammar_notes: null\n",
+      "source_yaml": "title: Test Script\nlines:\n  - slot: 1\n    text: \"संस्कृत ॰ नमो नमः\"\n",
       "title": "Test Script",
-      "description": "Draft",
+      "description": "",
       "lines": [
         {
           "slot": 1,
