@@ -756,3 +756,17 @@ updates:
   x_tweet_id: ''
   community_url: https://x.com/i/communities/1981771124343283876
   verified_by: []
+- entry_number: 47
+  date: '2026-12-09T15:47:46.902353'
+  actor_wallet: portal
+  action_type: portal_contact_lead
+  description: Portal submission via raajadharma.org — General Enquiry
+  lead_id: M36CO5IM0P
+  interest: General Enquiry
+  email_hash: sha256:dp_86a2861823cbedab4d6d714c01959173
+  referrer: direct
+  media_hashes: []
+  ipfs_hashes: []
+  x_tweet_id: ''
+  community_url: https://x.com/i/communities/1981771124343283876
+  verified_by: []
