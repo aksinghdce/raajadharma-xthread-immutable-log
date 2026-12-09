@@ -742,3 +742,17 @@ updates:
   reason: Same pattern
   source_hash: seedhash-1
   entry_number: 45
+- entry_number: 46
+  date: '2026-12-09T06:47:42.029348'
+  actor_wallet: portal
+  action_type: portal_contact_lead
+  description: Portal submission via raajadharma.org — General Enquiry
+  lead_id: O2ISOPMMH8
+  interest: General Enquiry
+  email_hash: sha256:dp_86a2861823cbedab4d6d714c01959173
+  referrer: direct
+  media_hashes: []
+  ipfs_hashes: []
+  x_tweet_id: ''
+  community_url: https://x.com/i/communities/1981771124343283876
+  verified_by: []
