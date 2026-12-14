@@ -806,3 +806,14 @@ updates:
   reason: Same pattern
   source_hash: seedhash-1
   entry_number: 51
+- action_type: conversation_seed_review_requested
+  seed_id: seed-1
+  segment_id: 2
+  requested_by: M007
+  requested_at: '2026-12-14T05:11:01.649847+00:00'
+  reason: Needs review
+  comment: Needs review
+  source_hash: seedhash
+  sha256_fingerprint: 9702b3dd902d7b1a0a45760e4295b5baf09c9be5d1c77522edc55edc1df3ba6c
+  review_id: review-20261214T051101-762944
+  entry_number: 52
