@@ -905,3 +905,12 @@ updates:
   reason: No longer needed
   source_hash: seedhash
   entry_number: 62
+- action_type: conversation_seed_duplicate
+  seed_id: seed-1
+  duplicate_of_id: seed-2
+  duplicate_of_title: Seed Two
+  marked_by: M007
+  marked_at: '2026-12-17T07:04:45.284046+00:00'
+  reason: Same pattern
+  source_hash: seedhash-1
+  entry_number: 63
